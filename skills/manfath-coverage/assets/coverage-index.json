@@ -1,0 +1,1767 @@
+{
+  "version": 1,
+  "videos": [
+    {
+      "id": "7715548120167370004",
+      "url": "https://www.tiktok.com/@manfathtech/video/7715548120167370004",
+      "publishedAt": "2026-12-04T20:27:20.000Z",
+      "title": "منفذ بحلته الجديدة",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "منفذ",
+            "ManFath"
+          ],
+          "classification": "title match only",
+          "note": "يشير العنوان إلى تحديث مظهر منفذ. لا يتوفر نص للمقطع."
+        }
+      ]
+    },
+    {
+      "id": "7714675791434501384",
+      "url": "https://www.tiktok.com/@manfathtech/video/7714675791434501384",
+      "publishedAt": "2026-12-02T12:02:18.000Z",
+      "title": "نسخة بصرية من نموذج جيف",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Jev",
+            "جيف"
+          ],
+          "classification": "title match only",
+          "note": "يذكر العنوان نسخة بصرية من نموذج جيف. لا يتوفر نص للمقطع."
+        }
+      ]
+    },
+    {
+      "id": "7713861936068267271",
+      "url": "https://www.tiktok.com/@manfathtech/video/7713861936068267271",
+      "publishedAt": "2026-11-30T07:24:08.000Z",
+      "title": "ايجنت، له عيون؟",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "FFmpeg",
+            "إف إف إم بيغ",
+            "Telegram",
+            "تيليجرام",
+            "كاميرا مراقبة"
+          ],
+          "classification": "explained",
+          "note": "يشرح كيف يلتقط FFmpeg صورة من بث الكاميرا ليجيب الوكيل عن أسئلة تيليجرام.",
+          "timestamp": "00:32.150"
+        }
+      ]
+    },
+    {
+      "id": "7711970603112074516",
+      "url": "https://www.tiktok.com/@manfathtech/video/7711970603112074516",
+      "publishedAt": "2026-11-25T05:04:47.000Z",
+      "title": "استخدام treg عبر MCP",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "treg",
+            "تريق",
+            "تريك",
+            "MCP",
+            "إم سي بي"
+          ],
+          "classification": "explained",
+          "note": "يعرض البحث عن وظائف LinkedIn واسترجاع تعليقات TikTok من خلال أدوات treg.",
+          "timestamp": "00:01.820"
+        }
+      ]
+    },
+    {
+      "id": "7711279905643793685",
+      "url": "https://www.tiktok.com/@manfathtech/video/7711279905643793685",
+      "publishedAt": "2026-11-23T08:24:31.000Z",
+      "title": "إيجنت يطلب من هنقرستيشن",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Phone Harness",
+            "فون هارنس",
+            "HungerStation",
+            "هنقرستيشن",
+            "Hunger Station"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام Phone Harness للتحكم بجهاز أندرويد وإعداد سلة مشتريات في هنقرستيشن.",
+          "timestamp": "00:33.650"
+        },
+        {
+          "names": [
+            "Hermes Agent",
+            "Hermes",
+            "هيرمز",
+            "هرمز",
+            "Telegram",
+            "تيليجرام"
+          ],
+          "classification": "explained",
+          "note": "يشرح دور هيرمز على الخادم المنزلي وكيف يتلقى الطلب عبر تيليجرام."
+        }
+      ]
+    },
+    {
+      "id": "7710411279449541896",
+      "url": "https://www.tiktok.com/@manfathtech/video/7710411279449541896",
+      "publishedAt": "2026-11-21T00:13:50.000Z",
+      "title": "مقارنة تكلفة النماذج باستخدام ccusage",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "ccusage",
+            "CC Usage",
+            "OpenCode",
+            "أوبن كود",
+            "تكلفة النماذج"
+          ],
+          "classification": "explained",
+          "note": "يعرض قراءة استهلاك OpenCode باستخدام ccusage لمقارنة أسعار النماذج."
+        }
+      ]
+    },
+    {
+      "id": "7710072704765791494",
+      "url": "https://www.tiktok.com/@manfathtech/video/7710072704765791494",
+      "publishedAt": "2026-11-20T02:20:02.000Z",
+      "title": "قناة منفذ ومكتبة الأكواد",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "مكتبة منفذ",
+            "مكتبة الأكواد",
+            "ManFath Code Library"
+          ],
+          "classification": "explained",
+          "note": "يعرّف بطريقة عرض التجارب على القناة ومشاركة الأكواد في مكتبة منفذ."
+        }
+      ]
+    },
+    {
+      "id": "7709760050486594836",
+      "url": "https://www.tiktok.com/@manfathtech/video/7709760050486594836",
+      "publishedAt": "2026-11-19T06:06:38.000Z",
+      "title": "ليش تبحث يدوي، جيف يضبطك",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Jev",
+            "جيف",
+            "TypeSafe",
+            "تايب سيف",
+            "Airbnb",
+            "إير بي إن بي"
+          ],
+          "classification": "explained",
+          "note": "يعرض البحث عن إقامة بمواصفات مكتوبة بلغة طبيعية باستخدام جيف وبيانات Airbnb."
+        }
+      ]
+    },
+    {
+      "id": "7709599104069881109",
+      "url": "https://www.tiktok.com/@manfathtech/video/7709599104069881109",
+      "publishedAt": "2026-11-18T19:42:13.000Z",
+      "title": "أستنسخ صوتك",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "ElevenLabs",
+            "Eleven Labs",
+            "إليفن لابز",
+            "11 Labs",
+            "استنساخ الصوت"
+          ],
+          "classification": "explained",
+          "note": "يعرض خطوات استنساخ الصوت وإضافته إلى مكتبة ElevenLabs."
+        }
+      ]
+    },
+    {
+      "id": "7709139500705860885",
+      "url": "https://www.tiktok.com/@manfathtech/video/7709139500705860885",
+      "publishedAt": "2026-11-17T13:58:41.000Z",
+      "title": "ثلاث مراحل في استخدام الذكاء الاصطناعي",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "تجربة الذكاء الاصطناعي",
+            "AI adoption"
+          ],
+          "classification": "explained",
+          "note": "يستعرض ثلاث مراحل من تجربة منفذ الشخصية مع الذكاء الاصطناعي."
+        },
+        {
+          "names": [
+            "ChatGPT",
+            "شات جي بي تي"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر ChatGPT مثالًا على مرحلة سؤال النماذج مباشرة."
+        }
+      ]
+    },
+    {
+      "id": "7707767181294980404",
+      "url": "https://www.tiktok.com/@manfathtech/video/7707767181294980404",
+      "publishedAt": "2026-11-13T21:13:20.000Z",
+      "title": "نماذج اتخاذ القرار فتحت أُفق جديد للذكاء الاصطناعي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Jev",
+            "جيف",
+            "نماذج اتخاذ القرار",
+            "تصنيف التذاكر"
+          ],
+          "classification": "explained",
+          "note": "يعرض فرز تذاكر عربية باستخدام نموذج محلي لاتخاذ القرار."
+        }
+      ]
+    },
+    {
+      "id": "7707319138758184244",
+      "url": "https://www.tiktok.com/@manfathtech/video/7707319138758184244",
+      "publishedAt": "2026-11-12T16:14:39.000Z",
+      "title": "بناء البيانات قبل بناء الداشبورد",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Excel",
+            "إكسل",
+            "ترتيب البيانات",
+            "لوحات البيانات"
+          ],
+          "classification": "explained",
+          "note": "يعرض إعادة تنظيم جدول إكسل قبل بناء لوحة البيانات."
+        }
+      ]
+    },
+    {
+      "id": "7706592640665537813",
+      "url": "https://www.tiktok.com/@manfathtech/video/7706592640665537813",
+      "publishedAt": "2026-11-10T17:15:33.000Z",
+      "title": "البرومت بالعربي غالي؟",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Tokenization",
+            "Tokens",
+            "التوكنات",
+            "الرموز",
+            "البرومبت بالعربي"
+          ],
+          "classification": "explained",
+          "note": "يشرح كيف يؤثر تقسيم النص العربي إلى رموز في استهلاك النموذج."
+        }
+      ]
+    },
+    {
+      "id": "7705755590710070546",
+      "url": "https://www.tiktok.com/@manfathtech/video/7705755590710070546",
+      "publishedAt": "2026-11-08T11:07:21.000Z",
+      "title": "اسحب بيانات اي قطاع من خريطة قوقل",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Google Maps",
+            "قوقل مابس",
+            "خرائط جوجل",
+            "Places API"
+          ],
+          "classification": "explained",
+          "note": "يعرض جمع بيانات أماكن من خرائط Google باستخدام مثال العيادات والصيدليات."
+        }
+      ]
+    },
+    {
+      "id": "7705141629468003592",
+      "url": "https://www.tiktok.com/@manfathtech/video/7705141629468003592",
+      "publishedAt": "2026-11-06T19:24:57.000Z",
+      "title": "تشغيل صوت بوسم NFC واختصارات آيفون",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "NFC Tags",
+            "NFC",
+            "Apple Shortcuts",
+            "اختصارات آبل"
+          ],
+          "classification": "explained",
+          "note": "يعرض ربط وسم NFC باختصار يشغّل ملفًا صوتيًا."
+        }
+      ]
+    },
+    {
+      "id": "7705091016574897416",
+      "url": "https://www.tiktok.com/@manfathtech/video/7705091016574897416",
+      "publishedAt": "2026-11-06T16:08:26.000Z",
+      "title": "التحكم بالآيفون عبر Phone Harness",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Phone Harness",
+            "فون هارنس",
+            "iPhone",
+            "آيفون",
+            "HungerStation",
+            "هنقرستيشن"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام مهارة Phone Harness على آيفون لاختيار مطعم من هنقرستيشن."
+        }
+      ]
+    },
+    {
+      "id": "7704765065408400660",
+      "url": "https://www.tiktok.com/@manfathtech/video/7704765065408400660",
+      "publishedAt": "2026-11-05T19:03:35.000Z",
+      "title": "ما معنى MCP؟",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "MCP",
+            "Model Context Protocol",
+            "إم سي بي",
+            "بروتوكول سياق النموذج"
+          ],
+          "classification": "explained",
+          "note": "يشرح كيف يوحّد MCP طريقة توصيل الأدوات بالوكيل ويشبّهه بمنفذ USB."
+        }
+      ]
+    },
+    {
+      "id": "7704349596280950034",
+      "url": "https://www.tiktok.com/@manfathtech/video/7704349596280950034",
+      "publishedAt": "2026-11-04T16:11:20.000Z",
+      "title": "فرز البريد بنموذج Decider محلي",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Decider",
+            "ديسايدر",
+            "نماذج اتخاذ القرار",
+            "فرز البريد"
+          ],
+          "classification": "explained",
+          "note": "يعرض نموذجًا محليًا يفرز البريد ويقترح أفراد الفريق للتعامل معه."
+        }
+      ]
+    },
+    {
+      "id": "7703285678821428488",
+      "url": "https://www.tiktok.com/@manfathtech/video/7703285678821428488",
+      "publishedAt": "2026-11-01T19:22:55.000Z",
+      "title": "الـ ذكاء الاصطناعي والمنهجية البحثية",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "الذكاء الاصطناعي في البحث",
+            "المنهجية البحثية",
+            "Nature",
+            "نيتشر"
+          ],
+          "classification": "explained",
+          "note": "يناقش سياسة Nature والإفصاح عن استخدام الذكاء الاصطناعي في البحث."
+        },
+        {
+          "names": [
+            "ASReview",
+            "AS Review",
+            "المراجعة المنهجية",
+            "Systematic review"
+          ],
+          "classification": "explained",
+          "note": "يعرض فرز الدراسات المرشحة للمراجعة باستخدام ASReview."
+        }
+      ]
+    },
+    {
+      "id": "7703264044420959496",
+      "url": "https://www.tiktok.com/@manfathtech/video/7703264044420959496",
+      "publishedAt": "2026-11-01T17:58:57.000Z",
+      "title": "Handy is very handy. Pun intended.",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Handy",
+            "Cohere Transcribe Arabic",
+            "الإملاء الصوتي",
+            "تحويل الكلام إلى نص"
+          ],
+          "classification": "explained",
+          "note": "يجرّب الإملاء بالعربية في Handy باستخدام نموذج Cohere."
+        }
+      ]
+    },
+    {
+      "id": "7702805773344165127",
+      "url": "https://www.tiktok.com/@manfathtech/video/7702805773344165127",
+      "publishedAt": "2026-10-31T12:20:34.000Z",
+      "title": "Top Buys in 2026: Worth Every Penny",
+      "titleSource": "export",
+      "topics": [
+        {
+          "names": [
+            "Top Buys in 2026",
+            "مشتريات 2026"
+          ],
+          "classification": "title match only",
+          "note": "هذا عنوان التصدير؛ لا يحدد الفهرس الأدوات المعروضة في المقطع."
+        }
+      ]
+    },
+    {
+      "id": "7701795393624919304",
+      "url": "https://www.tiktok.com/@manfathtech/video/7701795393624919304",
+      "publishedAt": "2026-10-28T18:59:54.000Z",
+      "title": "رتّب جدولك مع زملائك بضغطة زر",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "OR-Tools",
+            "OR Tools",
+            "جدولة المناوبات"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام Google OR-Tools لجدولة الحضور والعمل عن بعد مع مراعاة القيود."
+        }
+      ]
+    },
+    {
+      "id": "7701006101524843796",
+      "url": "https://www.tiktok.com/@manfathtech/video/7701006101524843796",
+      "publishedAt": "2026-10-26T15:56:51.000Z",
+      "title": "لوحة بيانات تفاعلية بالذكاء الاصطناعي",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "لوحة بيانات",
+            "Dashboard",
+            "تحليل البيانات",
+            "مخطط التشتت",
+            "Scatter plot"
+          ],
+          "classification": "explained",
+          "note": "يعرض اختيار الرسوم بالحوار وتوليد تقرير من تحليل بيانات الأفلام."
+        },
+        {
+          "names": [
+            "Power BI",
+            "باور بي آي"
+          ],
+          "classification": "title match only",
+          "note": "يقارن العنوان الأصلي اللوحة بـPower BI دون أن يشرح استعمال Power BI نفسه."
+        }
+      ]
+    },
+    {
+      "id": "7700221494957280532",
+      "url": "https://www.tiktok.com/@manfathtech/video/7700221494957280532",
+      "publishedAt": "2026-10-24T13:12:14.000Z",
+      "title": "داشبورد واتس آب | WhatsApp DashBoard",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "WhatsApp",
+            "واتساب",
+            "واتس اب",
+            "WA Crawl",
+            "wacrawl"
+          ],
+          "classification": "explained",
+          "note": "يعرض لوحة مبنية على محادثات واتساب المخزنة على ماك ويشرح دور WA Crawl."
+        },
+        {
+          "names": [
+            "Himalaya",
+            "هملايا",
+            "هيمالايا"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر استخدام Himalaya لإرسال البريد من اللوحة."
+        }
+      ]
+    },
+    {
+      "id": "7699258630226332946",
+      "url": "https://www.tiktok.com/@manfathtech/video/7699258630226332946",
+      "publishedAt": "2026-10-21T22:55:50.000Z",
+      "title": "التيرمنال لازم يكون سلس",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "WezTerm",
+            "ويزترم",
+            "zoxide",
+            "زيوكسايد",
+            "fzf",
+            "الطرفية",
+            "Terminal"
+          ],
+          "classification": "explained",
+          "note": "يستعرض بيئة الطرفية على ماك، مع التنقل بين المجلدات والبحث عن الملفات وتقسيم النوافذ."
+        }
+      ]
+    },
+    {
+      "id": "7698817754643614983",
+      "url": "https://www.tiktok.com/@manfathtech/video/7698817754643614983",
+      "publishedAt": "2026-10-20T18:24:59.000Z",
+      "title": "نظف الصورة من الخفيات باستخدام نماذج محلية",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "rembg",
+            "U2-Net",
+            "U2Net",
+            "إزالة الخلفية",
+            "uv",
+            "uvx"
+          ],
+          "classification": "explained",
+          "note": "يعرض إزالة خلفية صورة محليًا باستخدام rembg ونموذج U²-Net."
+        }
+      ]
+    },
+    {
+      "id": "7697972050702372104",
+      "url": "https://www.tiktok.com/@manfathtech/video/7697972050702372104",
+      "publishedAt": "2026-10-18T11:43:11.000Z",
+      "title": "نشرة منفذ",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "نشرة منفذ",
+            "ManFath News",
+            "أتمتة الأخبار"
+          ],
+          "classification": "explained",
+          "note": "يعلن إطلاق نشرة منفذ ويشرح كيف تجمع أخبار الذكاء الاصطناعي من مصادر مختلفة."
+        }
+      ]
+    },
+    {
+      "id": "7697611312041381126",
+      "url": "https://www.tiktok.com/@manfathtech/video/7697611312041381126",
+      "publishedAt": "2026-10-17T12:23:44.000Z",
+      "title": "الهندسة العكسية بالذكاء الاصطناعي",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Reverse Engineer Anything",
+            "الهندسة العكسية",
+            "MCP"
+          ],
+          "classification": "explained",
+          "note": "يناقش مشروعًا يربط أدوات الهندسة العكسية بوكلاء الذكاء الاصطناعي عبر MCP."
+        }
+      ]
+    },
+    {
+      "id": "7697354474746154260",
+      "url": "https://www.tiktok.com/@manfathtech/video/7697354474746154260",
+      "publishedAt": "2026-10-16T19:46:44.000Z",
+      "title": "تحويل HTML إلى PDF باستخدام WeasyPrint",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "WeasyPrint",
+            "ويزي برنت",
+            "HTML to PDF",
+            "تحويل HTML إلى PDF"
+          ],
+          "classification": "explained",
+          "note": "يشرح استخدام WeasyPrint لتحويل صفحات HTML منسقة إلى PDF."
+        }
+      ]
+    },
+    {
+      "id": "7697307416819404040",
+      "url": "https://www.tiktok.com/@manfathtech/video/7697307416819404040",
+      "publishedAt": "2026-10-16T16:44:04.000Z",
+      "title": "الى اكسل بالنماذج المحلية PDF فرغ ملفات",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "PDF",
+            "Excel",
+            "إكسل",
+            "استخراج جداول PDF"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخراج حقول وجداول من ملفات PDF محليًا وتفريغها في إكسل."
+        }
+      ]
+    },
+    {
+      "id": "7694048671595367701",
+      "url": "https://www.tiktok.com/@manfathtech/video/7694048671595367701",
+      "publishedAt": "2026-10-07T21:58:32.000Z",
+      "title": "مكينة صناعة العروض التقديمية",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "PPTX Generator",
+            "مولّد العروض",
+            "PowerPoint",
+            "باوربوينت"
+          ],
+          "classification": "explained",
+          "note": "يعرض إنشاء عرض تقديمي بأداة PPTX Generator مع الحفاظ على الهوية البصرية."
+        }
+      ]
+    },
+    {
+      "id": "7693554692034465044",
+      "url": "https://www.tiktok.com/@manfathtech/video/7693554692034465044",
+      "publishedAt": "2026-10-06T14:01:35.000Z",
+      "title": "إجابات مرئية باستخدام Answer Me With HTML",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Answer Me With HTML",
+            "answer-me-with-html",
+            "Answer Me in HTML",
+            "Answer in HTML"
+          ],
+          "classification": "explained",
+          "note": "يعرض كيف تحول المهارة الإجابة إلى صفحة HTML مرئية، مع مثال لاختيار ميكروفون.",
+          "timestamp": "00:09.940"
+        }
+      ]
+    },
+    {
+      "id": "7692873228557012244",
+      "url": "https://www.tiktok.com/@manfathtech/video/7692873228557012244",
+      "publishedAt": "2026-10-04T17:57:19.000Z",
+      "title": "ماسح الفواتير",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "OCR",
+            "التعرف الضوئي على الحروف",
+            "مسح الفواتير"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخراج بيانات من الفواتير الممسوحة وإظهارها في لوحة."
+        }
+      ]
+    },
+    {
+      "id": "7692860690410917141",
+      "url": "https://www.tiktok.com/@manfathtech/video/7692860690410917141",
+      "publishedAt": "2026-10-04T17:08:33.000Z",
+      "title": "سيرفر مجاني من اوركل.",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Oracle",
+            "أوراكل",
+            "أوركل",
+            "Oracle Cloud",
+            "OCI"
+          ],
+          "classification": "explained",
+          "note": "يعرض التسجيل للحصول على خادم من Oracle Cloud."
+        }
+      ]
+    },
+    {
+      "id": "7692672027999735061",
+      "url": "https://www.tiktok.com/@manfathtech/video/7692672027999735061",
+      "publishedAt": "2026-10-04T04:56:31.000Z",
+      "title": "شفّر بياناتك قبل مشاركتها مع ادوات الذكاء الاصطناعي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "تشفير بيانات إكسل",
+            "إخفاء البيانات",
+            "Passkey",
+            "مفتاح مرور"
+          ],
+          "classification": "explained",
+          "note": "يستعرض أداة لإخفاء قيم محددة من بيانات إكسل مع الحفاظ على نوعها لأغراض الرسوم البيانية."
+        }
+      ]
+    },
+    {
+      "id": "7692190761340767508",
+      "url": "https://www.tiktok.com/@manfathtech/video/7692190761340767508",
+      "publishedAt": "2026-10-02T21:48:53.000Z",
+      "title": "بناء لوحة بيانات من دون Power BI",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Streamlit",
+            "ستريملت",
+            "Developing with Streamlit",
+            "Extract Design MD",
+            "Google Stitch",
+            "جوجل ستيتش"
+          ],
+          "classification": "explained",
+          "note": "يعرض بناء لوحة تفاعلية بـStreamlit واستخراج الهوية باستخدام مهارة من Google Stitch."
+        },
+        {
+          "names": [
+            "Power BI",
+            "باور بي آي"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر Power BI للمقارنة ويعرض بناء اللوحة بأداة أخرى."
+        },
+        {
+          "names": [
+            "Codex CLI",
+            "كودكس",
+            "Claude Code",
+            "كلود كود"
+          ],
+          "classification": "explained",
+          "note": "يستعرض أدوات الطرفية المستخدمة لبدء العمل على لوحة البيانات."
+        }
+      ]
+    },
+    {
+      "id": "7691397201771203861",
+      "url": "https://www.tiktok.com/@manfathtech/video/7691397201771203861",
+      "publishedAt": "2026-09-30T18:29:34.000Z",
+      "title": "الايجنت يبيع ويشتري بالاسهم",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "تداول الأسهم",
+            "Stock trading"
+          ],
+          "classification": "explained",
+          "note": "يعرض مثالًا لوكيل يتعامل مع أمر بيع أسهم."
+        }
+      ]
+    },
+    {
+      "id": "7690673629683551508",
+      "url": "https://www.tiktok.com/@manfathtech/video/7690673629683551508",
+      "publishedAt": "2026-09-28T19:41:40.000Z",
+      "title": "خصص شات جي بي تي حسب احتياجك",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "ChatGPT",
+            "شات جي بي تي"
+          ],
+          "classification": "explained",
+          "note": "يستعرض إعدادات لتخصيص ChatGPT، منها سرعة الرد."
+        }
+      ]
+    },
+    {
+      "id": "7690334883243248917",
+      "url": "https://www.tiktok.com/@manfathtech/video/7690334883243248917",
+      "publishedAt": "2026-09-27T21:47:14.000Z",
+      "title": "مهارات لازم تجربها.",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Agent Skills",
+            "مهارات الوكلاء",
+            "مهارات الأيجنت"
+          ],
+          "classification": "explained",
+          "note": "يشرح استخدام مهارات جاهزة ويستعرض أمثلة من مستودعات مختلفة."
+        },
+        {
+          "names": [
+            "Academy Guide"
+          ],
+          "classification": "explained",
+          "note": "يشرح أن المهارة تجيب عن أسئلة Claude بالرجوع إلى وثائقه الرسمية.",
+          "timestamp": "00:24.360"
+        },
+        {
+          "names": [
+            "Skill Extractor",
+            "سكيل إكستراكتر"
+          ],
+          "classification": "explained",
+          "note": "يشرح كيف تُحوّل المهارة سياق محادثة إلى مهارة قابلة لإعادة الاستخدام.",
+          "timestamp": "00:53.550"
+        },
+        {
+          "names": [
+            "Last 30 Days",
+            "last30days",
+            "آخر 30 يومًا"
+          ],
+          "classification": "explained",
+          "note": "يشرح استخدام المهارة لتلخيص موضوع رائج من منشورات الشبكات الاجتماعية.",
+          "timestamp": "01:06.860"
+        },
+        {
+          "names": [
+            "Humanizer",
+            "هيومنايزر"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر Humanizer لإزالة علامات الكتابة المولّدة بالذكاء الاصطناعي.",
+          "timestamp": "01:19.910"
+        },
+        {
+          "names": [
+            "UX Writing Arabic",
+            "ux-writing-arabic",
+            "كتابة تجربة المستخدم بالعربية"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر مهارة كتابة تجربة المستخدم بالعربية بوصفها خيارًا للكتابة بالعربية.",
+          "timestamp": "01:29.120"
+        }
+      ]
+    },
+    {
+      "id": "7689921540653124885",
+      "url": "https://www.tiktok.com/@manfathtech/video/7689921540653124885",
+      "publishedAt": "2026-09-26T19:03:09.000Z",
+      "title": "إيجنت يحجز ويشتري عنك، ولكن؟",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Instinct",
+            "إنستينكت",
+            "وكيل الشراء",
+            "وكيل الحجز"
+          ],
+          "classification": "explained",
+          "note": "يستعرض أمثلة على شراء الوكيل وحجزه ويتناول حدود الصلاحيات الممنوحة له."
+        }
+      ]
+    },
+    {
+      "id": "7689574181826055445",
+      "url": "https://www.tiktok.com/@manfathtech/video/7689574181826055445",
+      "publishedAt": "2026-09-25T20:35:14.000Z",
+      "title": "منطوق للأصوات باللهجة السعودية",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "منطوق",
+            "ElevenLabs",
+            "Eleven Labs",
+            "إليفن لابز",
+            "11 Labs"
+          ],
+          "classification": "explained",
+          "note": "يقدم منطوق بوصفه واجهة تستعمل ElevenLabs ويستعرض الصوت باللهجة السعودية."
+        }
+      ]
+    },
+    {
+      "id": "7689062525920644372",
+      "url": "https://www.tiktok.com/@manfathtech/video/7689062525920644372",
+      "publishedAt": "2026-09-24T11:29:44.000Z",
+      "title": "تعلّم استخدام الذكاء الاصطناعي بالأمثلة",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "تعلّم الذكاء الاصطناعي",
+            "AI learning"
+          ],
+          "classification": "explained",
+          "note": "يعرض أمثلة على استخدام أدوات الذكاء الاصطناعي للتعلّم دون دورة مدفوعة."
+        }
+      ]
+    },
+    {
+      "id": "7688734034851253525",
+      "url": "https://www.tiktok.com/@manfathtech/video/7688734034851253525",
+      "publishedAt": "2026-09-23T14:14:59.000Z",
+      "title": "أستنسخ صوتك بالذكاء الاصطناعي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "ElevenLabs",
+            "Eleven Labs",
+            "إليفن لابز",
+            "11 Labs",
+            "استنساخ الصوت"
+          ],
+          "classification": "explained",
+          "note": "يعرض استنساخ الصوت بالذكاء الاصطناعي باستخدام ElevenLabs."
+        }
+      ]
+    },
+    {
+      "id": "7688649104871886100",
+      "url": "https://www.tiktok.com/@manfathtech/video/7688649104871886100",
+      "publishedAt": "2026-09-23T08:45:25.000Z",
+      "title": "تصفير العداد لمشتركين شات جي بي تي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "ChatGPT",
+            "شات جي بي تي",
+            "OpenAI",
+            "أوبن إيه آي"
+          ],
+          "classification": "explained",
+          "note": "يشرح المقصود بتصفير عداد الاستخدام لدى مشتركي ChatGPT."
+        }
+      ]
+    },
+    {
+      "id": "7688471036878195989",
+      "url": "https://www.tiktok.com/@manfathtech/video/7688471036878195989",
+      "publishedAt": "2026-09-22T21:14:28.000Z",
+      "title": "إيجنت محلي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "MLX",
+            "Qwen",
+            "كوين",
+            "Local AI agent",
+            "إيجنت محلي"
+          ],
+          "classification": "explained",
+          "note": "يعرض وكيلًا محليًا يستخدم Qwen وMLX لمعالجة ملف مبيعات."
+        },
+        {
+          "names": [
+            "Ollama",
+            "أولاما",
+            "اولاما"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر Ollama عند المقارنة مع MLX المستخدم في المثال."
+        }
+      ]
+    },
+    {
+      "id": "7688293713440804117",
+      "url": "https://www.tiktok.com/@manfathtech/video/7688293713440804117",
+      "publishedAt": "2026-09-22T09:46:20.000Z",
+      "title": "تجربة نموذج تفريغ صوت باللهجة السعودية",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Hugging Face",
+            "هاقنق فيس",
+            "Whisper",
+            "ويسبر",
+            "تحويل الكلام إلى نص",
+            "اللهجة السعودية"
+          ],
+          "classification": "explained",
+          "note": "يجرّب نموذج Whisper لنسخ مقطع باللهجة السعودية من Hugging Face ويعلّق على دقته."
+        }
+      ]
+    },
+    {
+      "id": "7687980610022870293",
+      "url": "https://www.tiktok.com/@manfathtech/video/7687980610022870293",
+      "publishedAt": "2026-09-21T13:31:18.000Z",
+      "title": "تصنيف الايميلات بالذكاء الاصطناعي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Jev",
+            "جيف",
+            "نماذج اتخاذ القرار",
+            "تصنيف البريد"
+          ],
+          "classification": "explained",
+          "note": "يعرض تصنيف الرسائل حسب مضمونها باستخدام نموذج جيف."
+        }
+      ]
+    },
+    {
+      "id": "7687943794460773652",
+      "url": "https://www.tiktok.com/@manfathtech/video/7687943794460773652",
+      "publishedAt": "2026-09-21T11:08:27.000Z",
+      "title": "مستنداتك الخاصة ماتحتاج نت",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "المستندات المحلية",
+            "العمل دون اتصال",
+            "Offline documents"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام مستندات خاصة مع وكيل يعمل دون بحث على الإنترنت."
+        }
+      ]
+    },
+    {
+      "id": "7687662491740032276",
+      "url": "https://www.tiktok.com/@manfathtech/video/7687662491740032276",
+      "publishedAt": "2026-09-20T16:56:51.000Z",
+      "title": "لا تفتح البوربوينت، الذكاء الاصطناعي يخلص امورك",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "العروض التقديمية",
+            "استخراج الهوية البصرية"
+          ],
+          "classification": "explained",
+          "note": "يعرض إنشاء شرائح ورسوم بيانية تحافظ على الهوية المستخرجة من مستند."
+        },
+        {
+          "names": [
+            "Plotly",
+            "بلوتلي"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر استخدام Plotly لإنشاء الرسوم البيانية داخل العرض."
+        }
+      ]
+    },
+    {
+      "id": "7686911771612892423",
+      "url": "https://www.tiktok.com/@manfathtech/video/7686911771612892423",
+      "publishedAt": "2026-09-18T16:23:39.000Z",
+      "title": "الأتمتة لم تعد كما كانت بعد اليوم",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "الأتمتة",
+            "Automation"
+          ],
+          "classification": "title match only",
+          "note": "عنوان المقطع يتناول الأتمتة. لا يتوفر نص يوضح الأدوات المستخدمة."
+        }
+      ]
+    },
+    {
+      "id": "7686409613909986580",
+      "url": "https://www.tiktok.com/@manfathtech/video/7686409613909986580",
+      "publishedAt": "2026-09-17T07:55:14.000Z",
+      "title": "جرد الأصول ومتابعتها",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "جرد",
+            "متابعة الأصول",
+            "محفظة استثمارية"
+          ],
+          "classification": "explained",
+          "note": "يعرض واجهة تجمع بيانات المحفظة وتتابع قيم الأصول."
+        }
+      ]
+    },
+    {
+      "id": "7685857718699183380",
+      "url": "https://www.tiktok.com/@manfathtech/video/7685857718699183380",
+      "publishedAt": "2026-09-15T20:13:32.000Z",
+      "title": "كيف بُني سكرتيرك",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Skrtrik",
+            "سكرتيرك",
+            "Hermes Agent",
+            "Hermes",
+            "هيرمز",
+            "هرمز"
+          ],
+          "classification": "explained",
+          "note": "يستعرض إطلاق وكلاء هيرمز مُدارين من خلال سكرتيرك."
+        }
+      ]
+    },
+    {
+      "id": "7685445513952365831",
+      "url": "https://www.tiktok.com/@manfathtech/video/7685445513952365831",
+      "publishedAt": "2026-09-14T17:33:56.000Z",
+      "title": "مع انخفاض سعر مودل الذكاء الاصطناعي لونا، تقدر تجربه بريال.",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "OpenRouter",
+            "Open Router",
+            "أوبن راوتر",
+            "Hermes Agent",
+            "هيرمز",
+            "هرمز"
+          ],
+          "classification": "explained",
+          "note": "يعرض ربط هيرمز بنموذج عبر OpenRouter وتحديد سقف الإنفاق."
+        }
+      ]
+    },
+    {
+      "id": "7685091527173082386",
+      "url": "https://www.tiktok.com/@manfathtech/video/7685091527173082386",
+      "publishedAt": "2026-09-13T18:40:15.000Z",
+      "title": "الايجنت يسوي اللي تبيه، بشرط تعطيه الاداه اللي تساعده",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Himalaya",
+            "هملايا",
+            "هيمالايا",
+            "Gmail",
+            "جيميل"
+          ],
+          "classification": "explained",
+          "note": "يعرض إعداد Himalaya مع Gmail وقراءة الرسائل من الطرفية."
+        }
+      ]
+    },
+    {
+      "id": "7684321617010347285",
+      "url": "https://www.tiktok.com/@manfathtech/video/7684321617010347285",
+      "publishedAt": "2026-09-11T17:04:07.000Z",
+      "title": "تزويد الوكيل بالأدوات عبر MCP",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Bright Data",
+            "برايت داتا",
+            "MCP",
+            "إم سي بي",
+            "Hermes Agent",
+            "هيرمز",
+            "هرمز"
+          ],
+          "classification": "explained",
+          "note": "يقارن نتائج الوكلاء ويعرض إضافة أدوات Bright Data إلى هيرمز عبر MCP."
+        },
+        {
+          "names": [
+            "Google Maps",
+            "قوقل مابس",
+            "خرائط جوجل",
+            "LinkedIn",
+            "لينكدإن"
+          ],
+          "classification": "explained",
+          "note": "يقارن النتائج بمثالين: تقييمات Google Maps ووظائف LinkedIn."
+        }
+      ]
+    },
+    {
+      "id": "7683931571614780692",
+      "url": "https://www.tiktok.com/@manfathtech/video/7683931571614780692",
+      "publishedAt": "2026-09-10T15:38:59.000Z",
+      "title": "skrtrik.manfath.link",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Skrtrik",
+            "سكرتيرك"
+          ],
+          "classification": "title match only",
+          "note": "يحيل عنوان المقطع إلى موقع سكرتيرك. لا يتوفر نص للمقطع."
+        }
+      ]
+    },
+    {
+      "id": "7682076900671491346",
+      "url": "https://www.tiktok.com/@manfathtech/video/7682076900671491346",
+      "publishedAt": "2026-09-05T15:41:59.000Z",
+      "title": "الايجنت يقرأ رسائلك ويلخّصها",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "WhatsApp",
+            "واتساب",
+            "واتس اب",
+            "SMS"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام بيانات الرسائل المحفوظة محليًا على ماك لإتاحة القراءة والتلخيص."
+        }
+      ]
+    },
+    {
+      "id": "7682071941573774599",
+      "url": "https://www.tiktok.com/@manfathtech/video/7682071941573774599",
+      "publishedAt": "2026-09-05T15:22:38.000Z",
+      "title": "الايجنت يرتب موعيدك واجتماعاتك",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Zoom",
+            "زوم",
+            "جدولة الاجتماعات"
+          ],
+          "classification": "explained",
+          "note": "يتناول استخدام تطبيقات Zoom لترتيب الاجتماعات وتهيئة سياقها."
+        }
+      ]
+    },
+    {
+      "id": "7681374809414110472",
+      "url": "https://www.tiktok.com/@manfathtech/video/7681374809414110472",
+      "publishedAt": "2026-09-03T18:17:26.000Z",
+      "title": "لا تسوي العروض يدوي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Presentation Skill",
+            "مهارة العروض التقديمية",
+            "Brand Extractor",
+            "براند إكستراكتر",
+            "استخراج الهوية البصرية"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام مهارة للعروض وأخرى لاستخراج هوية الموقع وإبقائها في العرض."
+        }
+      ]
+    },
+    {
+      "id": "7681361398282177799",
+      "url": "https://www.tiktok.com/@manfathtech/video/7681361398282177799",
+      "publishedAt": "2026-09-03T17:25:25.000Z",
+      "title": "أتمة الدخول لأي موقع",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "أتمتة المتصفح",
+            "Browser automation"
+          ],
+          "classification": "explained",
+          "note": "يعرض مثالًا لأتمتة تسجيل الدخول إلى موقع المسافر."
+        }
+      ]
+    },
+    {
+      "id": "7680674319848033554",
+      "url": "https://www.tiktok.com/@manfathtech/video/7680674319848033554",
+      "publishedAt": "2026-09-01T20:59:22.000Z",
+      "title": "إنشاء وكيل للعروض التقديمية",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Telegram",
+            "تيليجرام",
+            "PowerPoint",
+            "باوربوينت",
+            "العروض التقديمية"
+          ],
+          "classification": "explained",
+          "note": "يعرض إعداد وكيل يجهّز عروض PowerPoint ويتلقى الطلبات في تيليجرام."
+        },
+        {
+          "names": [
+            "SlideForge",
+            "Slide Forge",
+            "سلايد فورج"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر SlideForge أداة يستخدمها الوكيل لإنشاء عروض PowerPoint."
+        }
+      ]
+    },
+    {
+      "id": "7680263099013745927",
+      "url": "https://www.tiktok.com/@manfathtech/video/7680263099013745927",
+      "publishedAt": "2026-08-31T18:23:37.000Z",
+      "title": "استخراج بيانات السير الذاتية",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "السيرة الذاتية",
+            "CV parsing",
+            "استخراج بيانات السير الذاتية"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخراج البيانات التي يحتاجها موظف الموارد البشرية من مجموعة سير ذاتية."
+        }
+      ]
+    },
+    {
+      "id": "7679665668119072018",
+      "url": "https://www.tiktok.com/@manfathtech/video/7679665668119072018",
+      "publishedAt": "2026-08-30T03:45:09.000Z",
+      "title": "فواتيرك من قروب الواتس اب الى قوقل درايف",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Google Drive",
+            "قوقل درايف",
+            "جوجل درايف"
+          ],
+          "classification": "explained",
+          "note": "يعرض سير عمل يحفظ نسخة من فاتورة واتساب في Google Drive ويضيف رابطها إلى الجدول.",
+          "timestamp": "00:16.100"
+        },
+        {
+          "names": [
+            "Google Sheets",
+            "قوقل شيت",
+            "جوجل شيت",
+            "WhatsApp",
+            "واتساب",
+            "واتس اب"
+          ],
+          "classification": "explained",
+          "note": "يعرض تفريغ حقول فاتورة واردة في واتساب إلى Google Sheets.",
+          "timestamp": "00:03.480"
+        }
+      ]
+    },
+    {
+      "id": "7678731957588577544",
+      "url": "https://www.tiktok.com/@manfathtech/video/7678731957588577544",
+      "publishedAt": "2026-08-27T15:21:49.000Z",
+      "title": "ركب سكرتيرك وكيل ذكاء اصطناعي في جهازك مجانا واربطة بالواتس",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Hermes Agent",
+            "Hermes",
+            "هيرمز",
+            "هرمز",
+            "WhatsApp",
+            "واتساب",
+            "واتس اب"
+          ],
+          "classification": "explained",
+          "note": "يشرح تثبيت هيرمز على ماك وربطه بواتساب.",
+          "timestamp": "00:11.220"
+        },
+        {
+          "names": [
+            "Ollama",
+            "أولاما",
+            "اولاما"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام Ollama لتشغيل وتثبيت Hermes Agent على ماك.",
+          "timestamp": "00:14.170"
+        }
+      ]
+    },
+    {
+      "id": "7678322587591642386",
+      "url": "https://www.tiktok.com/@manfathtech/video/7678322587591642386",
+      "publishedAt": "2026-08-26T12:53:16.000Z",
+      "title": "راسل للبحث عن شقة",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Rasel",
+            "راسل",
+            "البحث العقاري"
+          ],
+          "classification": "explained",
+          "note": "يستعرض سيناريو البحث عن شقة في حي المصيف وتجهيز رسائل للمعلنين."
+        }
+      ]
+    },
+    {
+      "id": "7677744806117887252",
+      "url": "https://www.tiktok.com/@manfathtech/video/7677744806117887252",
+      "publishedAt": "2026-08-24T23:31:23.000Z",
+      "title": "شفّاط لاستخراج النصوص من الصور",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "شفاط",
+            "OCR",
+            "استخراج النصوص من الصور"
+          ],
+          "classification": "explained",
+          "note": "يستعرض أداة شفّاط لاستخراج النص من صور ومستندات."
+        }
+      ]
+    },
+    {
+      "id": "7677683107759131912",
+      "url": "https://www.tiktok.com/@manfathtech/video/7677683107759131912",
+      "publishedAt": "2026-08-24T19:31:47.000Z",
+      "title": "انتهى عصر البحث اليدوي عن المعلومة، هيرمز يخلص امورك",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Hermes Agent",
+            "Hermes",
+            "هيرمز",
+            "هرمز",
+            "GitHub",
+            "جيت هاب",
+            "حراج",
+            "Haraj"
+          ],
+          "classification": "explained",
+          "note": "يعرض مهام هيرمز اليومية، ومنها متابعة ترند GitHub والبحث في حراج."
+        }
+      ]
+    },
+    {
+      "id": "7677266211633188103",
+      "url": "https://www.tiktok.com/@manfathtech/video/7677266211633188103",
+      "publishedAt": "2026-08-23T16:33:58.000Z",
+      "title": "راسل يراسل نيابة عنك",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Rasel",
+            "راسل",
+            "البحث العقاري"
+          ],
+          "classification": "explained",
+          "note": "يشرح كيف يجهّز راسل رسائل نيابة عن الباحث عن شقة."
+        }
+      ]
+    },
+    {
+      "id": "7676623651310996743",
+      "url": "https://www.tiktok.com/@manfathtech/video/7676623651310996743",
+      "publishedAt": "2026-08-21T23:00:39.000Z",
+      "title": "الذكاء الاصطناعي يلخص لك قروبات الواتس اب",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Hermes Agent",
+            "Hermes",
+            "هيرمز",
+            "هرمز",
+            "WhatsApp",
+            "واتساب",
+            "واتس اب",
+            "Telegram",
+            "تيليجرام"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام هيرمز لتلخيص محادثات مجموعة واتساب وإرسال الملخص إلى تيليجرام."
+        }
+      ]
+    },
+    {
+      "id": "7674553961524792594",
+      "url": "https://www.tiktok.com/@manfathtech/video/7674553961524792594",
+      "publishedAt": "2026-08-16T09:09:05.000Z",
+      "title": "اصنع سكرتيرك الخاص",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Hermes Agent",
+            "Hermes",
+            "هيرمز",
+            "هرمز",
+            "Railway",
+            "ريلواي",
+            "Telegram",
+            "تيليجرام"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام Hermes كسكرتير شخصي وتشغيله على Railway وربطه بتيليجرام."
+        }
+      ]
+    },
+    {
+      "id": "7669518446765296914",
+      "url": "https://www.tiktok.com/@manfathtech/video/7669518446765296914",
+      "publishedAt": "2026-08-02T19:28:45.000Z",
+      "title": "دالة في إكسل لتوحيد أرقام الجوال",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Excel",
+            "إكسل",
+            "دوال إكسل"
+          ],
+          "classification": "explained",
+          "note": "يعرض إنشاء دالة لتوحيد صيغة أرقام الجوال السعودية."
+        }
+      ]
+    },
+    {
+      "id": "7666439647463001365",
+      "url": "https://www.tiktok.com/@manfathtech/video/7666439647463001365",
+      "publishedAt": "2026-07-25T12:21:23.000Z",
+      "title": "RAG",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "RAG",
+            "الاسترجاع المعزّز للتوليد",
+            "NotebookLM",
+            "نوت بوك إل إم"
+          ],
+          "classification": "explained",
+          "note": "يشرح فكرة RAG ويعرض NotebookLM للمستندات العامة."
+        },
+        {
+          "names": [
+            "LightRAG",
+            "لايت راغ"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر LightRAG خيارًا لتشغيل RAG على خادم خاص."
+        }
+      ]
+    },
+    {
+      "id": "7665839970430536981",
+      "url": "https://www.tiktok.com/@manfathtech/video/7665839970430536981",
+      "publishedAt": "2026-07-23T21:34:29.000Z",
+      "title": "إخفاء البيانات الحساسة قبل مشاركتها",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Python",
+            "بايثون"
+          ],
+          "classification": "explained",
+          "note": "يعرض سكربت بايثون يستبدل البيانات الحساسة ثم يعيدها باستخدام ملف المطابقة."
+        },
+        {
+          "names": [
+            "SynthID",
+            "Synth ID"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر SynthID مثالًا على العلامات المائية في المحتوى المولّد."
+        }
+      ]
+    },
+    {
+      "id": "7665086319344848135",
+      "url": "https://www.tiktok.com/@manfathtech/video/7665086319344848135",
+      "publishedAt": "2026-07-21T20:49:50.000Z",
+      "title": "معالجة ملفات إكسل باستخدام بايثون",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Python",
+            "بايثون",
+            "uv",
+            "pandas",
+            "openpyxl",
+            "Excel",
+            "إكسل"
+          ],
+          "classification": "explained",
+          "note": "يعرض تجهيز بيئة بايثون باستخدام uv واستعمال pandas وopenpyxl لمعالجة ملفات إكسل."
+        }
+      ]
+    },
+    {
+      "id": "7664350171634945301",
+      "url": "https://www.tiktok.com/@manfathtech/video/7664350171634945301",
+      "publishedAt": "2026-07-19T21:13:11.000Z",
+      "title": "زر في إكسل لمتابعة انتهاء العقود",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Excel",
+            "إكسل"
+          ],
+          "classification": "explained",
+          "note": "يعرض زرًا يحدد العقود التي يقترب موعد انتهائها."
+        }
+      ]
+    },
+    {
+      "id": "7664330228650478868",
+      "url": "https://www.tiktok.com/@manfathtech/video/7664330228650478868",
+      "publishedAt": "2026-07-19T19:55:47.000Z",
+      "title": "مكتبة الأكواد الجاهزة من منفذ",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "ManFath Code Library",
+            "مكتبة منفذ",
+            "مكتبة الأكواد"
+          ],
+          "classification": "explained",
+          "note": "يعرّف بمكتبة أكواد جاهزة لأتمتة المهام المتكررة."
+        }
+      ]
+    },
+    {
+      "id": "7663970505031978248",
+      "url": "https://www.tiktok.com/@manfathtech/video/7663970505031978248",
+      "publishedAt": "2026-07-18T20:40:01.000Z",
+      "title": "تجميع بيانات الرواتب في إكسل",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Excel",
+            "إكسل"
+          ],
+          "classification": "explained",
+          "note": "يعرض تجميع بيانات الرواتب من أوراق الشهور في ملف إكسل."
+        }
+      ]
+    },
+    {
+      "id": "7663241170742463751",
+      "url": "https://www.tiktok.com/@manfathtech/video/7663241170742463751",
+      "publishedAt": "2026-07-16T21:31:20.000Z",
+      "title": "تنظيف البيانات في إكسل",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Power Query",
+            "باور كويري",
+            "M language",
+            "لغة M",
+            "Excel",
+            "إكسل"
+          ],
+          "classification": "explained",
+          "note": "يعرض تنظيف الأسماء والأعمار في Power Query واستخدام تعبير بلغة M."
+        }
+      ]
+    },
+    {
+      "id": "7658414425363336465",
+      "url": "https://www.tiktok.com/@manfathtech/video/7658414425363336465",
+      "publishedAt": "2026-07-03T21:19:34.000Z",
+      "title": "أستخدم ادوات الذكاء الاصطناعي داخل اكسل",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Excel",
+            "إكسل"
+          ],
+          "classification": "title match only",
+          "note": "يذكر عنوان المقطع استخدام أدوات الذكاء الاصطناعي داخل إكسل. لا يتوفر نص للمقطع."
+        }
+      ]
+    },
+    {
+      "id": "7655654012661861653",
+      "url": "https://www.tiktok.com/@manfathtech/video/7655654012661861653",
+      "publishedAt": "2026-06-26T10:47:38.000Z",
+      "title": "باور كويري في إكسل",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Power Query",
+            "باور كويري",
+            "Excel",
+            "إكسل"
+          ],
+          "classification": "explained",
+          "note": "يستعرض معالجة بيانات ملف CSV باستخدام Power Query."
+        }
+      ]
+    },
+    {
+      "id": "7653778142124854548",
+      "url": "https://www.tiktok.com/@manfathtech/video/7653778142124854548",
+      "publishedAt": "2026-06-21T09:28:17.000Z",
+      "title": "إنشاء جدول محوري في إكسل",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Excel",
+            "إكسل",
+            "PivotTable",
+            "Pivot Table",
+            "الجدول المحوري"
+          ],
+          "classification": "explained",
+          "note": "يبني جدولًا محوريًا يلخص تقييم الموظفين حسب القسم."
+        }
+      ]
+    },
+    {
+      "id": "7652991767574351125",
+      "url": "https://www.tiktok.com/@manfathtech/video/7652991767574351125",
+      "publishedAt": "2026-06-19T06:36:49.000Z",
+      "title": "التعبئة السريعة في إكسل",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Excel",
+            "إكسل",
+            "Flash Fill",
+            "التعبئة السريعة"
+          ],
+          "classification": "explained",
+          "note": "يعرض فصل الأسماء ودمجها في إكسل باستخدام التعبئة السريعة."
+        }
+      ]
+    }
+  ]
+}

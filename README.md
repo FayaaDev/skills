@@ -20,6 +20,16 @@ npx skills add https://github.com/FayaaDev/skills --skill paramiko-test-server
 
 Requires Python 3 and network access. Credential mode requires Paramiko (or `uv` to provide it); SSH alias mode uses native `ssh`. See [setup and usage](skills/paramiko-test-server/SKILL.md).
 
+### ManFath Coverage
+
+Find the original ManFath TikToks that explain or mention a tool, model, or skill.
+
+```bash
+npx skills add https://github.com/FayaaDev/skills --skill manfath-coverage
+```
+
+The skill includes a [coverage index](skills/manfath-coverage/assets/coverage-index.json) with original TikTok links and reviewed evidence.
+
 ## Development
 
 CLI source and tests live in `skills/souq/harajcli/` and `skills/souq/aqarcli/`.
