@@ -1,6 +1,11 @@
 .DS_Store
 .opencode/
 **/.opencode/
+!/.opencode/
+/.opencode/*
+!/.opencode/plugins/
+/.opencode/plugins/*
+!/.opencode/plugins/howtorun/
 node_modules/
 **/node_modules/
 skills/souq/harajcli/dist/
