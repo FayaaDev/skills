@@ -2,6 +2,92 @@
   "version": 1,
   "videos": [
     {
+      "id": "7716784093375073544",
+      "url": "https://www.tiktok.com/@manfathtech/video/7716784093375073544",
+      "publishedAt": "2026-12-08T07:40:00.000Z",
+      "title": "قوقل تدعم ربط الخرائط مع وكلاء الذكاء الاصطناعي",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Google Maps",
+            "خرائط جوجل",
+            "خرائط قوقل",
+            "قوقل مابس",
+            "Maps Experience agent tools"
+          ],
+          "classification": "explained",
+          "note": "يشرح تفعيل أدوات خرائط جوجل وربطها بالوكيل، ثم يعرض نتائج استعلام عن أقرب فروع دانكن وتقييماتها."
+        },
+        {
+          "names": [
+            "Hermes Agent",
+            "Hermes",
+            "هيرمز",
+            "هرمز"
+          ],
+          "classification": "explained",
+          "note": "يعرض حفظ مفتاح خرائط جوجل في هيرمز، ثم يطلب من الوكيل تثبيت أداة الخرائط."
+        },
+        {
+          "names": [
+            "MCP",
+            "Model Context Protocol",
+            "إم سي بي",
+            "بروتوكول سياق النموذج"
+          ],
+          "classification": "explained",
+          "note": "يوضّح تركيب خادم MCP الخاص بخرائط جوجل في هيرمز."
+        }
+      ]
+    },
+    {
+      "id": "7716642830067698962",
+      "url": "https://www.tiktok.com/@manfathtech/video/7716642830067698962",
+      "publishedAt": "2026-12-07T19:15:36.000Z",
+      "title": "إضافات سعودية في ChatGPT",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "ChatGPT Plugins",
+            "ChatGPT",
+            "شات جي بي تي",
+            "إضافات شات جي بي تي",
+            "بلقنز"
+          ],
+          "classification": "explained",
+          "note": "يعرض البحث عن الإضافات السعودية في ChatGPT وتجربة خدمتين داخل المحادثة."
+        },
+        {
+          "names": [
+            "AlRajhi Capital",
+            "Al Rajhi Capital",
+            "الراجحي المالية",
+            "الراجحي"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام إضافة الراجحي المالية للاستعلام عن الرصيد والمحافظ داخل ChatGPT."
+        },
+        {
+          "names": [
+            "Sakani",
+            "سكني"
+          ],
+          "classification": "explained",
+          "note": "يعرض استخدام إضافة سكني لعرض خيارات عقارية وأسعارها داخل ChatGPT."
+        },
+        {
+          "names": [
+            "Aqar",
+            "عقار"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر عقار ضمن الإضافات السعودية الظاهرة في القائمة."
+        }
+      ]
+    },
+    {
       "id": "7715548120167370004",
       "url": "https://www.tiktok.com/@manfathtech/video/7715548120167370004",
       "publishedAt": "2026-12-04T20:27:20.000Z",
