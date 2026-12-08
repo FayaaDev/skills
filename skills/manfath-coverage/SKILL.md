@@ -1,12 +1,14 @@
 ---
 name: manfath-coverage
 description: Find original ManFath (منفذ) TikToks about a named tool, Agent Skill, model, or technique. Use when viewers ask whether ManFath covered, explained, demonstrated, or mentioned something, or which ManFath TikTok to watch. استخدمها للإجابة عن أسئلة مثل «هل تكلم منفذ عن هذه المهارة؟» و«هل سبق لمنفذ أن ذكر هذه الأداة؟».
-compatibility: Requires the bundled coverage index or HTTPS access to raw.githubusercontent.com.
+compatibility: Uses HTTPS access to raw.githubusercontent.com for the latest index. The bundled index works offline.
 ---
 
 # ManFath TikTok coverage
 
-1. Read [the coverage index](assets/coverage-index.json). If you only have this Markdown file, fetch `https://raw.githubusercontent.com/FayaaDev/skills/main/skills/manfath-coverage/assets/coverage-index.json`.
+1. On each lookup, fetch the full [live coverage index](https://raw.githubusercontent.com/FayaaDev/skills/main/skills/manfath-coverage/assets/coverage-index.json). Use this JSON if it is valid, even if the installed copy is available. Do not substitute search snippets or a copy from a previous lookup. If your fetch tool supports it, request cache revalidation.
+   - A valid index is a JSON object with `version: 1` and a `videos` array. Treat an error page, truncated response, or unreadable index as a failed fetch.
+   - If the live index cannot be fetched or is invalid, read the [bundled index](assets/coverage-index.json) and apply the same validation. Whenever you use the bundle, tell the viewer in their language that it may be missing newer videos. If neither source is valid, say you couldn’t access the coverage index and stop.
 2. Search `title` and `topics[].names` for the requested name and its known English and Arabic variants. Ignore capitalization and harmless differences in spacing, punctuation, and Arabic diacritics. Match whole names or phrases: for example, `Hermes Agent`, `هيرمز`, and `هرمز` can refer to the same tool. A generic word shared by two names is not a match. If a name could refer to different tools and context doesn't resolve it, ask which one the viewer means.
 3. For each match, use the strongest evidence **for the requested name**:
    - **explained**: A matching topic is marked `explained`; the clip discusses how it works or demonstrates it.
@@ -17,7 +19,5 @@ compatibility: Requires the bundled coverage index or HTTPS access to raw.github
 For Arabic replies, use **شرح الأداة أو المهارة**، **ذكرها**، or **تطابق في العنوان فقط**, adapting the wording to the topic.
 
 If the index loads successfully and contains no match, say “I couldn’t find a matching TikTok in ManFath’s indexed library.” In Arabic: «لم أجد مقطعًا مطابقًا في فهرس منفذ على تيك توك.» This does not mean ManFath never covered the topic.
-
-If the index is missing, inaccessible, or invalid JSON, say you couldn't access the coverage index. A valid index is a JSON object with `version: 1` and a `videos` array. Report an unreadable index separately from an empty search.
 
 For ManFath editors adding a post, see the [maintenance workflow](assets/maintenance.md).
