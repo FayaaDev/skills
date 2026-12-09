@@ -88,6 +88,82 @@
       ]
     },
     {
+      "id": "7716418518635334918",
+      "url": "https://www.tiktok.com/@manfathtech/video/7716418518635334918",
+      "publishedAt": "2026-12-07T04:44:58.000Z",
+      "title": "Jellykit: أدوات PDF وCSV والصور في المتصفح",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Jellykit",
+            "Jellykit.site",
+            "جيلي كِت"
+          ],
+          "classification": "explained",
+          "note": "يعرض تشغيل مجموعة أدوات داخل المتصفح، من اكتشاف ملف PDF إلى إنشاء مخطط من CSV وفتح أداة صور التواصل الاجتماعي."
+        },
+        {
+          "names": [
+            "CSV Charts",
+            "CSV Studio",
+            "مخططات CSV",
+            "تحليل CSV"
+          ],
+          "classification": "explained",
+          "note": "يفتح ملف CSV ويعرض رسومًا بيانية جاهزة من بياناته."
+        },
+        {
+          "names": [
+            "PDF Studio",
+            "PDF Editor",
+            "تحرير PDF"
+          ],
+          "classification": "mentioned",
+          "note": "يعرض خيارات تحرير ودمج PDF بعد اكتشاف الملف."
+        },
+        {
+          "names": [
+            "Social Image Maker",
+            "مقاسات صور التواصل",
+            "صور السوشال ميديا"
+          ],
+          "classification": "explained",
+          "note": "يفتح أداة تجهيز الصور بمقاسات منصات التواصل."
+        }
+      ]
+    },
+    {
+      "id": "7715656770751909140",
+      "url": "https://www.tiktok.com/@manfathtech/video/7715656770751909140",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "title": "البحث في مقاطع منفذ بمهارة تغطية منفذ",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "ManFath Coverage",
+            "manfath-coverage",
+            "مهارة تغطية منفذ",
+            "البحث في مقاطع منفذ"
+          ],
+          "classification": "explained",
+          "note": "يعرض أمر تثبيت المهارة، ثم يسأل الوكيل عن جديد منفذ وعن المقاطع التي تتناول لوحات المعلومات."
+        },
+        {
+          "names": [
+            "Dashboard",
+            "داشبورد",
+            "لوحات المعلومات",
+            "Excel",
+            "إكسل"
+          ],
+          "classification": "mentioned",
+          "note": "يستخدم الداشبورد وإكسل مثالين لموضوعات يمكن البحث عنها في المقاطع."
+        }
+      ]
+    },
+    {
       "id": "7715548120167370004",
       "url": "https://www.tiktok.com/@manfathtech/video/7715548120167370004",
       "publishedAt": "2026-12-04T20:27:20.000Z",
@@ -105,6 +181,35 @@
       ]
     },
     {
+      "id": "7714965316803038471",
+      "url": "https://www.tiktok.com/@manfathtech/video/7714965316803038471",
+      "publishedAt": "2026-12-03T06:45:50.000Z",
+      "title": "Presenton: إنشاء العروض من القوالب",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Presenton",
+            "بريزنتون",
+            "عروض تقديمية",
+            "AI presentation generator"
+          ],
+          "classification": "explained",
+          "note": "يعرض مستودع Presenton وواجهة إنشاء عرض، مع اختيار القالب وعدد الشرائح وضبط صياغة المحتوى والتصدير."
+        },
+        {
+          "names": [
+            "ChatGPT",
+            "شات جي بي تي",
+            "Claude",
+            "كلود"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر استخدام الاشتراك الحالي في ChatGPT أو Claude لإنشاء العروض."
+        }
+      ]
+    },
+    {
       "id": "7714675791434501384",
       "url": "https://www.tiktok.com/@manfathtech/video/7714675791434501384",
       "publishedAt": "2026-12-02T12:02:18.000Z",
@@ -118,6 +223,42 @@
           ],
           "classification": "title match only",
           "note": "يذكر العنوان نسخة بصرية من نموذج جيف. لا يتوفر نص للمقطع."
+        }
+      ]
+    },
+    {
+      "id": "7714190350012730630",
+      "url": "https://www.tiktok.com/@manfathtech/video/7714190350012730630",
+      "publishedAt": "2026-12-01T04:41:00.000Z",
+      "title": "ما الفرق بين اشتراك ChatGPT واستخدام API؟",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "ChatGPT",
+            "شات جي بي تي",
+            "اشتراك ChatGPT",
+            "ChatGPT subscription"
+          ],
+          "classification": "explained",
+          "note": "يوضّح أن ChatGPT منتج جاهز للتفاعل مع النموذج، ويقارنه بوصول المطوّر المباشر عبر الواجهة البرمجية."
+        },
+        {
+          "names": [
+            "API",
+            "OpenAI API",
+            "واجهة برمجة التطبيقات"
+          ],
+          "classification": "explained",
+          "note": "يشرح دور الواجهة البرمجية في ربط التطبيق بالنموذج وضبطه بحسب حاجة المطوّر."
+        },
+        {
+          "names": [
+            "Claude",
+            "كلود"
+          ],
+          "classification": "mentioned",
+          "note": "يذكر Claude مثالًا على تطبيق جاهز ويستخدمه في مقارنة الاشتراك بالاستخدام عبر API."
         }
       ]
     },
