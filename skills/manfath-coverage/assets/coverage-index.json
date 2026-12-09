@@ -2,6 +2,36 @@
   "version": 1,
   "videos": [
     {
+      "id": "7717251454553066753",
+      "url": "https://www.tiktok.com/@manfathtech/video/7717251454553066753",
+      "publishedAt": "2026-12-09T10:37:09.000Z",
+      "title": "الشات بوت صار ضروري",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "CopilotKit",
+            "Copilot Kit",
+            "كوبايلوت كيت",
+            "كوبيلوت كيت"
+          ],
+          "classification": "explained",
+          "note": "يعرّف بـ CopilotKit كقالب جاهز لدمج مساعد محادثة في الموقع باستخدام نموذج ذكاء اصطناعي تختاره، ويعرض المساعد على موقع منفذ."
+        },
+        {
+          "names": [
+            "Website chatbot",
+            "Chatbot",
+            "شات بوت",
+            "مساعد محادثة للموقع",
+            "روبوت محادثة"
+          ],
+          "classification": "explained",
+          "note": "يعرض مساعد المحادثة داخل موقع منفذ ويذكر إمكانية ربطه باشتراكك في نموذج ذكاء اصطناعي."
+        }
+      ]
+    },
+    {
       "id": "7716784093375073544",
       "url": "https://www.tiktok.com/@manfathtech/video/7716784093375073544",
       "publishedAt": "2026-12-08T07:40:00.000Z",
