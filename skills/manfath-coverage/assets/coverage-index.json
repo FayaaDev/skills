@@ -2,6 +2,133 @@
   "version": 1,
   "videos": [
     {
+      "id": "7718744078342573333",
+      "url": "https://www.tiktok.com/@manfathtech/video/7718744078342573333",
+      "publishedAt": "2026-12-13T11:09:22.000Z",
+      "title": "الذكاء الاصطناعي والطباعة ثلاثية الابعاد",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "3D printing",
+            "الطباعة ثلاثية الأبعاد",
+            "الطباعة ثلاثية الابعاد"
+          ],
+          "classification": "explained",
+          "note": "يعرض قطعًا طبعها بعد إنشاء مجسماتها بالذكاء الاصطناعي، ويبيّن ما تحتاج إليه للبدء: Blender وبرنامج تقطيع يناسب طابعتك.",
+          "timestamp": "00:16.350"
+        },
+        {
+          "names": [
+            "Interactive 3D models",
+            "Interactive 3D on the web",
+            "مجسمات ثلاثية الأبعاد تفاعلية",
+            "مجسم تفاعلي للموقع"
+          ],
+          "classification": "explained",
+          "note": "يستعرض يدًا روبوتية تفاعلية في الموقع، ويوضح كيف تدير المجسم وتسحب أجزاءه.",
+          "timestamp": "00:10.510"
+        },
+        {
+          "names": [
+            "ManFath 3D printing guide",
+            "دليل الطباعة ثلاثية الأبعاد",
+            "دليل الطباعة ثلاثية الابعاد"
+          ],
+          "classification": "explained",
+          "note": "يوضح كيف تحمّل الدليل من مكتبة منفذ وتعطيه لوكيلك ليُنشئ مجسمًا للموقع أو يجهّز ملفًا للطباعة.",
+          "timestamp": "00:34.640"
+        },
+        {
+          "names": [
+            "Blender",
+            "بلندر"
+          ],
+          "classification": "mentioned",
+          "note": "يوصي بتنزيل Blender للبدء.",
+          "timestamp": "00:28.800"
+        }
+      ]
+    },
+    {
+      "id": "7718691750688214290",
+      "url": "https://www.tiktok.com/@manfathtech/video/7718691750688214290",
+      "publishedAt": "2026-12-13T07:46:19.000Z",
+      "title": "شغّل نموذج ذكاء اصطناعي على البلايستيشن 5",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "PlayStation 5",
+            "PS5",
+            "بلايستيشن 5",
+            "بلاي ستيشن 5",
+            "البلايستيشن 5"
+          ],
+          "classification": "explained",
+          "note": "يعرض ردًا من نموذج يعمل على الجهاز عبر تيليجرام، ويوضح دور سرعة نقل البيانات من الذاكرة في توليد النصوص."
+        },
+        {
+          "names": [
+            "PS5LM",
+            "بي إس فايف إل إم"
+          ],
+          "classification": "explained",
+          "note": "يعرض موقع PS5LM ويبيّن كيفية التحقق من توافق الجهاز قبل البدء.",
+          "timestamp": "00:53.570"
+        },
+        {
+          "names": [
+            "PS5AISTATION",
+            "PS5 AI Station"
+          ],
+          "classification": "explained",
+          "note": "يعرض مستودع المشروع ويبيّن طريقة تنزيله وفتح مجلده في OpenCode لتشغيل النموذج على الجهاز.",
+          "timestamp": "01:00.810"
+        },
+        {
+          "names": [
+            "Memory bandwidth",
+            "عرض نطاق الذاكرة",
+            "سرعة نقل البيانات من الذاكرة"
+          ],
+          "classification": "explained",
+          "note": "يشرح أثر سرعة نقل البيانات بين الذاكرة ومعالج الرسوميات، ويعرض مقارنة تقديرية بين أجهزة مختلفة.",
+          "timestamp": "00:29.910"
+        },
+        {
+          "names": [
+            "OpenCode",
+            "Open Code",
+            "أوبن كود"
+          ],
+          "classification": "explained",
+          "note": "يفتح مجلد المشروع في OpenCode ويوضح ما يطلبه من الوكيل ليتّبع تعليمات المشروع ويشغّل النموذج.",
+          "timestamp": "01:16.030"
+        },
+        {
+          "names": [
+            "Qwen4-35B",
+            "Qwen4-35B Abliterated",
+            "Qwen 4 35B",
+            "كوين 4"
+          ],
+          "classification": "mentioned",
+          "note": "يعرض اسم النموذج على الشاشة ويستخدمه مثالًا للتشغيل على الجهاز."
+        },
+        {
+          "names": [
+            "Telegram",
+            "تيليجرام",
+            "تليجرام"
+          ],
+          "classification": "explained",
+          "note": "يبدأ المقطع برسالة عبر تيليجرام لعرض ردّ النموذج الذي يعمل على الجهاز.",
+          "timestamp": "00:00.870"
+        }
+      ]
+    },
+    {
       "id": "7717251454553066753",
       "url": "https://www.tiktok.com/@manfathtech/video/7717251454553066753",
       "publishedAt": "2026-12-09T10:37:09.000Z",
