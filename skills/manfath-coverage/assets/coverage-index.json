@@ -2,6 +2,54 @@
   "version": 1,
   "videos": [
     {
+      "id": "7719026250299215125",
+      "url": "https://www.tiktok.com/@manfathtech/video/7719026250299215125",
+      "publishedAt": "2026-12-14T05:24:24.000Z",
+      "title": "معضلة اليمين لليسار",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Right-to-Left Mark",
+            "RLM",
+            "U+200F",
+            "RTL",
+            "علامة الاتجاه من اليمين إلى اليسار",
+            "اتجاه النص العربي"
+          ],
+          "classification": "explained",
+          "note": "يشرح كيف تضبط علامة الاتجاه المخفية ترتيب النص عند الجمع بين العربية والإنجليزية، ويعرض مثالًا قبل استخدامها وبعده."
+        },
+        {
+          "names": [
+            "Unicode Explorer",
+            "unicode-explorer.com",
+            "مستكشف يونيكود"
+          ],
+          "classification": "explained",
+          "note": "يعرض صفحة العلامة وزر نسخها في موقع Unicode Explorer."
+        },
+        {
+          "names": [
+            "iPhone Text Replacement",
+            "Text Replacement",
+            "استبدال النص",
+            "اختصارات لوحة مفاتيح آيفون"
+          ],
+          "classification": "explained",
+          "note": "يعرض إضافة اختصار على آيفون لإدراج علامة الاتجاه المخفية قبل كتابة الرسالة."
+        },
+        {
+          "names": [
+            "WhatsApp",
+            "واتساب"
+          ],
+          "classification": "mentioned",
+          "note": "يستخدم واتساب لعرض أثر العلامة على ترتيب رسالة تجمع بين العربية والإنجليزية."
+        }
+      ]
+    },
+    {
       "id": "7718744078342573333",
       "url": "https://www.tiktok.com/@manfathtech/video/7718744078342573333",
       "publishedAt": "2026-12-13T11:09:22.000Z",
