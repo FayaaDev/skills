@@ -2,6 +2,53 @@
   "version": 1,
   "videos": [
     {
+      "id": "7719742859997367604",
+      "url": "https://www.tiktok.com/@manfathtech/video/7719742859997367604",
+      "publishedAt": "2026-12-16T03:45:10.000Z",
+      "title": "ترشيد استهلاك التوكنات في ChatGPT وCodex",
+      "titleSource": "editorial",
+      "topics": [
+        {
+          "names": [
+            "Token usage",
+            "استهلاك التوكنات",
+            "Tokens",
+            "التوكنات"
+          ],
+          "classification": "explained",
+          "note": "يشرح متى يُختصر السياق أو تُجدَّد الجلسة لتقليل الاستهلاك."
+        },
+        {
+          "names": [
+            "ChatGPT",
+            "شات جي بي تي",
+            "Codex",
+            "كودكس"
+          ],
+          "classification": "explained",
+          "note": "يعرض خبر اشتراك ChatGPT وCodex في حد استخدام واحد ويشرح أثره في الحد الأسبوعي."
+        },
+        {
+          "names": [
+            "Cached input",
+            "Prompt caching",
+            "التخزين المؤقت للمدخلات",
+            "كاش المدخلات"
+          ],
+          "classification": "explained",
+          "note": "يشرح الفرق بين المدخلات العادية والمخزَّنة مؤقتًا ويعرض مثالًا من جدول التسعير."
+        },
+        {
+          "names": [
+            "Ponytail",
+            "بوني تيل"
+          ],
+          "classification": "explained",
+          "note": "يعرض رسمًا من اختبار مطوّر الإضافة لتوضيح هدفها في تقليل أسطر الكود."
+        }
+      ]
+    },
+    {
       "id": "7719026250299215125",
       "url": "https://www.tiktok.com/@manfathtech/video/7719026250299215125",
       "publishedAt": "2026-12-14T05:24:24.000Z",
