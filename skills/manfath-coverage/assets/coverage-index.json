@@ -2,6 +2,33 @@
   "version": 1,
   "videos": [
     {
+      "id": "7720187706097061128",
+      "url": "https://www.tiktok.com/@manfathtech/video/7720187706097061128",
+      "publishedAt": "2026-12-17T08:31:24.000Z",
+      "title": "SaudiOffers1bot",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "SaudiOffers1bot",
+            "Saudi Offers Bot",
+            "بوت العروض السعودية",
+            "بوت عروض تيليجرام"
+          ],
+          "classification": "explained",
+          "note": "Shows the Telegram bot being started and used to browse and search for offers."
+        },
+        {
+          "names": [
+            "Claude",
+            "كلود"
+          ],
+          "classification": "mentioned",
+          "note": "Claude is entered as a search query in the offers bot."
+        }
+      ]
+    },
+    {
       "id": "7719742859997367604",
       "url": "https://www.tiktok.com/@manfathtech/video/7719742859997367604",
       "publishedAt": "2026-12-16T03:45:10.000Z",
