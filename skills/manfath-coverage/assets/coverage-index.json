@@ -2,6 +2,32 @@
   "version": 1,
   "videos": [
     {
+      "id": "7721026360038133012",
+      "url": "https://www.tiktok.com/@manfathtech/video/7721026360038133012",
+      "publishedAt": "2026-12-19T14:45:48.000Z",
+      "title": "هيمنة نموذج استرا",
+      "titleSource": "caption",
+      "topics": [
+        {
+          "names": [
+            "Astra Pro",
+            "أسترا برو",
+            "استرا برو"
+          ],
+          "classification": "explained",
+          "note": "يعيد صاحب المقطع اختبار ادعاء متداول عن قدرات النموذج، ويعرض ما جرى في محاولته عبر ChatGPT."
+        },
+        {
+          "names": [
+            "ChatGPT",
+            "شات جي بي تي"
+          ],
+          "classification": "mentioned",
+          "note": "تظهر واجهة ChatGPT أثناء تجربة النموذج."
+        }
+      ]
+    },
+    {
       "id": "7720187706097061128",
       "url": "https://www.tiktok.com/@manfathtech/video/7720187706097061128",
       "publishedAt": "2026-12-17T08:31:24.000Z",
