@@ -30,6 +30,21 @@ npx skills add https://github.com/FayaaDev/skills --skill manfath-coverage
 
 The skill includes a [coverage index](skills/manfath-coverage/assets/coverage-index.json) with original TikTok links and reviewed evidence.
 
+### Manee Vaccination Reminder
+
+انسخ النص والصقه في مساعد يستطيع فتح الروابط وتشغيل الأدوات محليًا:
+
+```text
+اتّبع مهارة مَنيع:
+https://raw.githubusercontent.com/FayaaDev/skills/main/skills/vaccination-reminder-card/SKILL.md
+
+ساعدني في معرفة مواعيد تطعيم طفلي في السعودية. اسألني عن المعلومات اللازمة فقط، واستخدم أحدث إصدار منشور من محرك مَنيع. إذا تعذّر تشغيل المحرك، لا تخمّن المواعيد.
+```
+
+ابدأ بتاريخ الميلاد للمواعيد الروتينية. إذا رغبت في مراجعة الجرعات المسجّلة، غطِّ الاسم ورقم الهوية قبل مشاركة الشهادة، واستخدم مساعدًا يعالجها محليًا. لحساب المواعيد في متصفحك مباشرة، افتح [مَنيع](https://manee.fayaalab.com/).
+
+See the [Manee skill instructions](skills/vaccination-reminder-card/SKILL.md).
+
 ## Development
 
 CLI source and tests live in `skills/souq/harajcli/` and `skills/souq/aqarcli/`.
